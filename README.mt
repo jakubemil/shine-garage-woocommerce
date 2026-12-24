@@ -17,4 +17,4 @@ car-detailing-products.csv - lista produktów do importu
 homepage-sections.php - kod dla strony głównej
 
 
-Strona główna.
+Strona główna
