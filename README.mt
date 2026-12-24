@@ -1,4 +1,4 @@
-Shine Garage
+Shine Garage (PROJEKT NIE DOKOŃCZONY)
 
 Demonstracyjny sklep z kosmetykami samochodowymi, przygotowany do portfolio. Ceny są przykładowe.
 
